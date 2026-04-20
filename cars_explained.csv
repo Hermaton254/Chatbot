@@ -1,0 +1,128 @@
+Keywords,Utterance,Response
+"insurance, cost, premium","how much is car insurance in Kenya, insurance cost","Car insurance in Kenya varies by type: Third Party (KSh 5,000–15,000/year), Comprehensive (~3%–7.5% of car value, e.g., KSh 25,000–100,000/year), depending on vehicle value and insurer."
+
+"insurance, comprehensive, full cover","is comprehensive insurance expensive in Kenya","Comprehensive insurance usually costs 3%–7.5% of your car’s value. Example: a KSh 1M car costs about KSh 30,000–75,000 per year, while a KSh 3M car may cost KSh 90,000–200,000+ annually."
+
+"insurance, third party, cheapest","what is the cheapest car insurance in Kenya","Third Party Only is the cheapest option, costing about KSh 5,000–15,000 per year. It only covers damage or injury to other people, not your own car."
+
+"maintenance, service, cost","how much does car maintenance cost in Kenya","Routine maintenance typically costs KSh 54,000–65,000 per year. Minor service is about KSh 12,000–15,000 and major service KSh 30,000–35,000 per visit."
+
+"service, oil change, garage","how much is car servicing in Kenya","A minor service (oil change, filters, inspection) costs KSh 12,000–15,000 every 5,000–7,500 km. A major service costs KSh 30,000–35,000 every 20,000 km."
+
+"repairs, spare parts, breakdown","car repair costs in Kenya","Unexpected repairs vary widely but average KSh 20,000–40,000 per year for items like brakes, suspension, and minor engine fixes."
+
+"tires, tyre, replacement","how much are tyres in Kenya","A full set of tyres costs about KSh 25,000–50,000 depending on brand and size. Rotation and alignment are recommended every 10,000 km."
+
+"battery, dead, replacement","car battery cost Kenya","Car batteries in Kenya cost about KSh 7,000–25,000 depending on size and brand. They typically last 2–3 years."
+
+"total cost, ownership, running cost","how much does it cost to own a car in Kenya","Total yearly cost (fuel, insurance, maintenance, repairs, parking) can range from KSh 200,000 to 500,000+ depending on the vehicle and usage."
+
+"budget, affordable, cheap running","which cars are cheap to maintain in Kenya","Low-maintenance cars include Toyota Vitz (KSh 500K–1.3M, low service costs), Mazda Demio (KSh 600K–1.2M), and Toyota Axio (KSh 800K–1.4M) due to affordable parts and fuel efficiency."
+
+
+"car types, categories, vehicles","what types of cars are available in Kenya","Common car types in Kenya include sedans, hatchbacks, SUVs, station wagons, pickups, and vans depending on budget and use."
+
+"sedan, saloon, comfort","what is a sedan car in Kenya","Sedans (e.g., Toyota Axio, Toyota Premio, Mazda Axela) are popular for comfort and fuel efficiency, costing about KSh 800K–3M."
+
+"hatchback, small car, compact","what are hatchback cars in Kenya","Hatchbacks like Toyota Vitz, Mazda Demio, and Suzuki Swift are small, fuel-efficient, and cost about KSh 450K–1.5M."
+
+"suv, offroad, 4x4","best SUVs in Kenya","Popular SUVs include Toyota Harrier (KSh 2.5M–4M), Nissan X-Trail (KSh 1.8M–3M), and Toyota Prado (KSh 4M–8M). They offer space and off-road ability."
+
+"pickup, truck, load","pickup trucks in Kenya","Common pickups include Toyota Hilux (KSh 2.5M–6M), Isuzu D-Max (KSh 2M–5M), and Ford Ranger (KSh 3M–6M), used for business and transport."
+
+"station wagon, probox, family","what is a station wagon in Kenya","Station wagons like Toyota Probox and Toyota Fielder (KSh 900K–1.8M) are widely used for business and family transport due to space and durability."
+
+"van, matatu, transport","van cars in Kenya","Vans like Toyota Hiace and Nissan NV350 are used for public transport (matatus) and cargo, costing about KSh 1.5M–4M."
+
+"luxury, premium, high end","luxury cars in Kenya","Luxury cars include BMW X5 (KSh 4M–8M), Mercedes-Benz C-Class (KSh 3M–7M), and Range Rover Evoque (KSh 5M–10M)."
+
+
+"toyota, models","what toyota models are available in Kenya","Toyota models in Kenya include Vitz, Passo, IST, Axio, Premio, Corolla, RAV4, Harrier, Prado, Land Cruiser V8, Fielder, Probox, Succeed, Prius, Aqua, Corolla Hybrid, Hilux, and Tacoma."
+
+"vitz, toyota, hatchback","tell me about Toyota Vitz","Toyota Vitz costs about KSh 500K–1.3M and offers fuel efficiency of around 20–23 km/l, making it a popular small hatchback in Kenya."
+
+"passo, toyota, small car","tell me about Toyota Passo","Toyota Passo costs around KSh 550K–1.2M and has fuel economy of 18–22 km/l, ideal for city driving."
+
+"ist, toyota, compact","tell me about Toyota IST","Toyota IST costs about KSh 700K–1.4M with fuel economy of 16–20 km/l and offers a compact SUV-like design."
+
+"axio, toyota, sedan","tell me about Toyota Axio","Toyota Axio costs KSh 800K–1.4M and delivers 18–22 km/l fuel economy, making it a reliable and affordable sedan."
+
+"premio, toyota, sedan","tell me about Toyota Premio","Toyota Premio costs KSh 1.2M–2.5M with fuel economy of 14–18 km/l and is known for comfort and durability."
+
+"corolla, toyota, sedan","tell me about Toyota Corolla","Toyota Corolla costs KSh 1.5M–3.5M and offers 14–20 km/l fuel economy depending on the model year."
+
+"rav4, toyota, suv","tell me about Toyota RAV4","Toyota RAV4 costs KSh 1.8M–4M and offers 12–16 km/l fuel economy with strong SUV performance."
+
+"harrier, toyota, suv","tell me about Toyota Harrier","Toyota Harrier costs KSh 2.5M–4M and delivers 10–14 km/l, known for luxury SUV comfort."
+
+"prado, toyota, suv","tell me about Toyota Prado","Toyota Prado costs KSh 4M–8M+ and has fuel economy of 8–12 km/l, ideal for off-road and luxury use."
+
+"fielder, toyota, wagon","tell me about Toyota Fielder","Toyota Fielder costs KSh 900K–1.8M with fuel economy of 16–20 km/l, widely used for family and business."
+
+"probox, toyota, wagon","tell me about Toyota Probox","Toyota Probox costs KSh 700K–1.5M and offers 18–22 km/l fuel economy, popular for commercial use."
+
+"succeed, toyota, wagon","tell me about Toyota Succeed","Toyota Succeed costs KSh 750K–1.5M with fuel economy of 17–21 km/l and is used for cargo and business."
+
+"prius, toyota, hybrid","tell me about Toyota Prius","Toyota Prius costs KSh 1.3M–2.2M and is very fuel efficient at 25–30 km/l, making it a top hybrid choice."
+
+"aqua, toyota, hybrid","tell me about Toyota Aqua","Toyota Aqua costs KSh 900K–1.6M and delivers 25–32 km/l fuel economy, one of the most efficient cars in Kenya."
+
+"hilux, toyota, pickup","tell me about Toyota Hilux","Toyota Hilux costs KSh 2.5M–6M with fuel economy of 10–14 km/l, widely used for work and off-road driving."
+
+"tacoma, toyota, pickup","tell me about Toyota Tacoma","Toyota Tacoma costs KSh 3M–6M and offers 9–13 km/l fuel economy, a durable pickup truck option."
+
+
+"mercedes, models, cars","what mercedes cars are available in Kenya","Popular Mercedes-Benz models in Kenya include C-Class, E-Class, S-Class, GLA, GLC, GLE, and GLS with prices ranging from KSh 2.5M to 12M+ depending on model."
+
+"c-class, mercedes, sedan","tell me about Mercedes C-Class","Mercedes C-Class costs about KSh 3M–7M with fuel economy of 10–15 km/l, known for luxury and comfort."
+
+"e-class, mercedes, sedan","tell me about Mercedes E-Class","Mercedes E-Class costs KSh 4M–8M and offers 9–14 km/l fuel economy with advanced luxury features."
+
+"gle, mercedes, suv","tell me about Mercedes GLE","Mercedes GLE costs KSh 5M–10M and delivers 8–12 km/l, a premium luxury SUV."
+
+"bmw, models, cars","what bmw cars are available in Kenya","BMW models in Kenya include 3 Series, 5 Series, X1, X3, X5, and X6 with prices ranging from KSh 2.5M to 10M+."
+
+"3 series, bmw, sedan","tell me about BMW 3 Series","BMW 3 Series costs KSh 2.5M–6M with fuel economy of 10–15 km/l, known for sporty performance."
+
+"x5, bmw, suv","tell me about BMW X5","BMW X5 costs KSh 4M–8M with fuel economy of 8–12 km/l and offers luxury SUV performance."
+
+"x3, bmw, suv","tell me about BMW X3","BMW X3 costs KSh 3M–6M and delivers 9–14 km/l fuel economy, a mid-size luxury SUV."
+
+"porsche, models, cars","what porsche cars are available in Kenya","Porsche models in Kenya include Cayenne, Macan, Panamera, and 911 with prices ranging from KSh 6M to 20M+."
+
+"cayenne, porsche, suv","tell me about Porsche Cayenne","Porsche Cayenne costs KSh 6M–12M with fuel economy of 7–12 km/l, a high-performance luxury SUV."
+
+"macan, porsche, suv","tell me about Porsche Macan","Porsche Macan costs KSh 5M–10M and offers 8–13 km/l fuel economy with sporty handling."
+
+"911, porsche, sports","tell me about Porsche 911","Porsche 911 costs KSh 12M–20M+ and has fuel economy of 6–10 km/l, a high-performance sports car."
+
+"luxury, cars, comparison","compare BMW, Mercedes and Porsche","BMW focuses on sporty driving, Mercedes emphasizes comfort and luxury, while Porsche focuses on high-performance sports driving. Prices range from KSh 2.5M to 20M+ depending on model."
+
+
+"volkswagen, vw, models","what volkswagen cars are available in Kenya","Volkswagen models in Kenya include Golf, Polo, Passat, Tiguan, and Touareg with prices ranging from KSh 1.5M to 6M+."
+
+"golf, volkswagen, hatchback","tell me about Volkswagen Golf","Volkswagen Golf costs KSh 1.8M–4M with fuel economy of 12–18 km/l, known for solid build and sporty feel."
+
+"polo, volkswagen, small","tell me about Volkswagen Polo","Volkswagen Polo costs KSh 1.5M–3M and offers 14–18 km/l fuel economy, a reliable compact hatchback."
+
+"volvo, models, cars","what volvo cars are available in Kenya","Volvo models include XC40, XC60, XC90, and S60 with prices ranging from KSh 3M to 10M+."
+
+"xc60, volvo, suv","tell me about Volvo XC60","Volvo XC60 costs KSh 4M–7M with fuel economy of 10–14 km/l, known for safety and luxury."
+
+"kia, models, cars","what kia cars are available in Kenya","Kia models include Picanto, Sportage, Sorento, and Rio with prices ranging from KSh 900K to 4M."
+
+"picanto, kia, small","tell me about Kia Picanto","Kia Picanto costs KSh 900K–1.6M with fuel economy of 18–22 km/l, a small and affordable city car."
+
+"sportage, kia, suv","tell me about Kia Sportage","Kia Sportage costs KSh 2.5M–4M with fuel economy of 12–16 km/l, a popular compact SUV."
+
+"mazda, models, cars","what mazda cars are available in Kenya","Mazda models include Demio, Axela, CX-5, CX-3, and Atenza with prices ranging from KSh 600K to 4M."
+
+"demio, mazda, hatchback","tell me about Mazda Demio","Mazda Demio costs KSh 600K–1.2M with fuel economy of 18–22 km/l, very popular for affordability."
+
+"cx5, mazda, suv","tell me about Mazda CX-5","Mazda CX-5 costs KSh 2M–4M with fuel economy of 12–16 km/l, a stylish mid-size SUV."
+
+"honda, models, cars","what honda cars are available in Kenya","Honda models include Fit, Vezel, CR-V, Civic, and Insight with prices ranging from KSh 850K to 5M."
+
+"fit, honda, hatchback","tell me about Honda Fit","Honda Fit costs KSh 850K–1.4M with fuel economy of 22–26 km/l, one of the most fuel-efficient cars in Kenya."
+
+"vezel, honda, suv","tell me about Honda Vezel","Honda Vezel costs KSh 1.5M–3M with fuel economy of 18–22 km/l, a popular hybrid-friendly SUV."
